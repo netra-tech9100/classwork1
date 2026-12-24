@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset = "UTF-8"/>
+        <meta namen="viewport"content = "width = device-width,initial-scale = 1"/>
+        <title>Document</title>
+        </head>
+        <body>
+            <h1 id = "mhyh1">Welcome</h1>
+            <h2></h2>
+            <button onclick = "sayWelcom()">Say Welcom</button>
+            <button onclick = "towhere()">SAy Welcome</button>
+            <script>
+                function sayWelcome(){
+                    console.log('btn clicked')
+                    const h1_tag = document.getElementNyTagName("h1")
+                    console.log(h1_tag)
+
+                    const h1 = document.getElementById("myh1")
+                    h1.innerText = "WELCOME DKTE"
+                }
+
+                function toWhere(){
+                    const h2_arr = document.getElementsByTagName("h2")
+                    h2_arr[0].innerText = "In Pune"
+                }
+            </script>
+        </body>
+</html>
